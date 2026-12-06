@@ -61,13 +61,14 @@
    "role": "student",
    "box": {
     "iter": 250000,
-    "salt": "gHU070dMkF7LnkOVy1RCGw==",
-    "iv": "ao8WtRhIQeXi2tmv",
-    "ct": "3hMvfUVuNQ6CD94+EavTJ3oO1IxOfWycFH+Fs/WsFgcll+Niz2PDaCeudRiVjTALoa3F8oyp1FilBP24bN3BVvdP6OZX+P3GhpxesNqnIlG+84mhLRvzO77Vfz2PM3MgwRmC3YZNwmFggZqnpw=="
+    "salt": "bm6AVcz+XOXNY9k/RaBeIA==",
+    "iv": "QeZNqmwdFC5n2Fqd",
+    "ct": "gYNv5HNf/U5tm8aBpi58wscnDB1qkNqbYoRlmZHVQVUXT+bBXfCty1J/Sm5Kr6Ju0iLNIM6G3IpoUFIr9Rpn6ADris+3KEMut5lUTC+hqMLNTk7nQr1S/kQ5aP2clBdM3Ti6VDIYUlvCvgvbcA=="
    },
-   "status": "invited",
+   "status": "active",
    "invitedAt": "2026-12-06T06:50:14.471Z",
-   "by": "master"
+   "by": "master",
+   "registeredAt": "2026-12-06T06:53:40.258Z"
   },
   {
    "id": "student",
