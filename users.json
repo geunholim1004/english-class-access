@@ -86,7 +86,7 @@
    "registeredAt": "2026-11-28T13:49:52.961Z"
   },
   {
-   "id": "t.edward",
+   "id": "t.edward100",
    "name": "T.edward",
    "role": "teacher",
    "box": {
@@ -98,7 +98,11 @@
    "status": "active",
    "invitedAt": "2026-11-28T14:16:52.123Z",
    "by": "master",
-   "registeredAt": "2026-11-28T14:17:48.420Z"
+   "registeredAt": "2026-11-28T14:17:48.420Z",
+   "renamedFrom": [
+    "t.edward"
+   ],
+   "renamedAt": "2026-12-09T21:42:04.106Z"
   },
   {
    "id": "yeseul",
