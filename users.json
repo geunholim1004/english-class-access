@@ -46,12 +46,12 @@
    "role": "student",
    "box": {
     "iter": 250000,
-    "salt": "jBNRIs4gC7AZ3uSVltB5Sg==",
-    "iv": "Z3tpnsWC719BQF5r",
-    "ct": "foES9FtolWhRtdyPaSW61lZjJyhM4/qeMs+Bz9CnOf56eaAhJT0U56vLHldU0UJMnxQ1pyd3uzZ0hEZdYAoJEWMQIbxvH2UlmHUZYGeOUXXsNmxiWq+3fjqKuw8e1f4Kuag8stOV9uBZwaMDvA=="
+    "salt": "PVh1cORL6QvZbPs1Rrb5WA==",
+    "iv": "hHsFDWzInH81C7qC",
+    "ct": "jfNgrNYhZLVz75LUSISPRJkWPZGac0/Rh1PxIvwALirWvIKymdUTPEeaAqgs/WY+lH6S0HdzP2KegQdmhvnuHso7AnbAKY5JhDiISu8/coRvXLrqKM2RM0x5K29WCMO+MSxn/UNzlhv/wjnyIw=="
    },
    "status": "invited",
-   "invitedAt": "2026-11-28T13:13:11.488Z",
+   "invitedAt": "2026-12-09T22:26:26.794Z",
    "by": "master"
   },
   {
