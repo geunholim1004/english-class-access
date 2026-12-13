@@ -46,18 +46,18 @@
    "role": "student",
    "box": {
     "iter": 250000,
-    "salt": "2+n6V+DNOluasH7NMHuv9g==",
-    "iv": "ODxlvIsq8Dq2KFaI",
-    "ct": "biPjMQYPpkGpStID2qmuOD7Os7VEDCTezRclJsmatZ5XB5Dg3eEpL/RJuduDAtvLvIYrxrE5ufdyItHqsLUeQbpLpvMDPu6omXMpZ6S5V/6fJ8vqbrZUgmrY88fShTLAPg09oGaponRYtiE0nA=="
+    "salt": "7b4fZRTjVtXNZU5LE6ivuQ==",
+    "iv": "9+/eDxniKnwy9qqk",
+    "ct": "3Pc0FT7LwyZr7wb4GfG8LbEibZbFVrgMBykxykGn7dA9SqpMU/LGoSbSKDemZpgd3fyYhZIbMr19AMNS+guE6C6bpzupU3pZjZSuHhOMB+z3BVShwh6JLKrohmxlSV/NnobffgNBhNexVaRKFg=="
    },
    "status": "invited",
-   "invitedAt": "2026-12-13T16:14:11.789Z",
+   "invitedAt": "2026-12-13T16:20:52.774Z",
    "by": "master",
    "bioBox": {
     "iter": 250000,
-    "salt": "CEuERkpOhNo4smTpxev1nA==",
-    "iv": "ZXBhyXR1C2u40Shh",
-    "ct": "FdcUp8XJJ3sVkbQwUmzdUftwxE0hE34SvUXoAmBoVh5uh+05OFnMKn2Rv/4ikk0+oD6z4RayODbOQm3BY8vUAV88ceDAM+a7PlqmoWE7YG5GJd6hoMI/WxBuD0DHvr/4pAG/8TXa1dpE8MeUDQ=="
+    "salt": "iPddXHdkLmzAPkItgnNrbA==",
+    "iv": "hmcfstemJVDcXEkN",
+    "ct": "0hnSHhKrpI4vWiHpGLsY2gwIv3ES9xQ5lAOWYNm9ov2dBI5oyI/5GgR8fidXUeIkO+r0wn6NAxvx5JNSw8XpCY+Q4rYgRwf87bcPeB96FzzFXc6rIsVQlWq7QW9dAeWZojnGYwNdhdBoV1YSnA=="
    }
   },
   {
