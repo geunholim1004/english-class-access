@@ -46,19 +46,20 @@
    "role": "student",
    "box": {
     "iter": 250000,
-    "salt": "7b4fZRTjVtXNZU5LE6ivuQ==",
-    "iv": "9+/eDxniKnwy9qqk",
-    "ct": "3Pc0FT7LwyZr7wb4GfG8LbEibZbFVrgMBykxykGn7dA9SqpMU/LGoSbSKDemZpgd3fyYhZIbMr19AMNS+guE6C6bpzupU3pZjZSuHhOMB+z3BVShwh6JLKrohmxlSV/NnobffgNBhNexVaRKFg=="
+    "salt": "eeziDrbcff6P+LkUrkjbrQ==",
+    "iv": "Om/1udjg6Ws3g/oP",
+    "ct": "MA7Pq8LJuFk7ZpVkhT72ZnUdWZc/VAu78YVqcnCbidVdO8C408k7iGtJrvv8dr2J6cS2n8H/DVc0yQ4/aRn3kTCMIi9GPcSKvL8/QGJGLxOMwFqGw+F63T6ancF2I2OOCic7QbycQit+6wzzsg=="
    },
-   "status": "invited",
+   "status": "active",
    "invitedAt": "2026-12-13T16:20:52.774Z",
    "by": "master",
    "bioBox": {
     "iter": 250000,
-    "salt": "iPddXHdkLmzAPkItgnNrbA==",
-    "iv": "hmcfstemJVDcXEkN",
-    "ct": "0hnSHhKrpI4vWiHpGLsY2gwIv3ES9xQ5lAOWYNm9ov2dBI5oyI/5GgR8fidXUeIkO+r0wn6NAxvx5JNSw8XpCY+Q4rYgRwf87bcPeB96FzzFXc6rIsVQlWq7QW9dAeWZojnGYwNdhdBoV1YSnA=="
-   }
+    "salt": "4l3oJKytI1Rt35h1GOEmsw==",
+    "iv": "JZc6btNLQpGwfEF3",
+    "ct": "qAG/LGxdOyrMiMN1ptbB73xDpHtxLfTJWecR3U9vC62wgDxKr3QUrEI8b5WHB3tHXMND4skGkm7SMjamSppYWpASXD6TDM9ZWILCBh4j05bDHAc86/DNC6RYwFr1N/v7EbvLSHY5l6/un0HWaA=="
+   },
+   "registeredAt": "2026-12-13T16:23:06.401Z"
   },
   {
    "id": "fastfastgun",
