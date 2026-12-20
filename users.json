@@ -5,12 +5,13 @@
    "name": "Daniel Yulin",
    "box": {
     "iter": 250000,
-    "salt": "IyLdiRPEqZNYU9lhwY25ww==",
-    "iv": "/FH0bpaGf3R8vBxW",
-    "ct": "Cn6+n4TLqcMH/X/v3ZZuRt3KaNAwX0VYlvUfwEEEf/J98ZZbzYd8oyAKPJDystX8HD6jxagSrv36GmnUIUSZiVmVEjBVue2OBQoVxZSKurEF+txXqBgK7bQHzbhM7UYq0wcp8mgdzNpkn4sR9A=="
+    "salt": "N8Ol8NVSCvqmE1DfNxR8HA==",
+    "iv": "Hd/aT8s4Gfo6AfKc",
+    "ct": "D/zuJdRDfMZNcZWJRgR/nVUsSvymJdm16F5ZPn0u2uiMArn71d6wNRqMqPD8NW+dXMEjhYeqPaNW10iTyORcPt52sswBu7cbakdqxqS2zTugfTmDdLJJnFuujuhyxNC+hJOycajsYyorn9+l9Q=="
    },
-   "status": "invited",
-   "invitedAt": "2026-12-09T22:23:09.463Z"
+   "status": "active",
+   "invitedAt": "2026-12-09T22:23:09.463Z",
+   "registeredAt": "2026-12-20T08:08:09.348Z"
   },
   {
    "id": "edward1004",
